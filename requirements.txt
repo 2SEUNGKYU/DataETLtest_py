@@ -10,7 +10,6 @@ cartopy
 cdsapi
 geopy
 geopandas
-databricks-connect==16.4.13
 databricks-sdk
 pandas
 matplotlib
