@@ -1,0 +1,22 @@
+# Python Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets
+.secrets
+local.settings.json
+
+# Generated outputs
+out/
+
+# IDE / Tools
+.vscode/
+.claude/
